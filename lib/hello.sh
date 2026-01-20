@@ -1,6 +1,7 @@
 #!/bin/bash
 
-echo "What's your name"
-read my_name
+# MAIN BRANCH VERSION - Asking for name differently
+echo "Welcome! Please type your name: "
+read user_name
 
-echo "Hello, $my_name"
+echo "Hello there, $user_name! Nice to meet you."
