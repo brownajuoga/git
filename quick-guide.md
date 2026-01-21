@@ -1,5 +1,9 @@
 # Git Project - Quick Guide
 
+## Repository Location
+- Local repository: /home/aabrown/gogo/work/hello
+- Remote repository: https://learn.zone01kisumu.ke/git/aabrown/git
+
 ## Project Structure
 - `hello/` - Main repository with all exercises
 - `cloned_hello/` - Clone for remote exercises
