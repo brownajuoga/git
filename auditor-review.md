@@ -41,15 +41,6 @@ git diff <branch1>..<branch2>     # Compare branches
 
 
 
-
-
-
-
-
-
-
-
-
 # Git Exercises - Auditor Review
 
 ## Exercise 1: Setting Up Git
@@ -57,7 +48,6 @@ git diff <branch1>..<branch2>     # Compare branches
 # Configure Git
 git config --global user.name "Your Name"
 git config --global user.email "your.email@example.com"
-
 
 
 ## Exercise 2: Git Commits
@@ -101,7 +91,6 @@ git add hello.sh
 git commit -m "Add default parameter logic"
 
 
-
 ## Exercise 3: History
 
 # Show One-Line History
@@ -134,7 +123,6 @@ cat hello.sh
 
 # Return to Latest Version
 git checkout master
-
 
 
 ## Exercise 5: TAG me
@@ -227,7 +215,7 @@ name=${1:-"World"}
 echo "Hello, $name"
 
 git add hello.sh
-git commit --am --no-edit
+git commit --amend --no-edit
 
 
 ## Exercise 7: Move it
